@@ -1,6 +1,10 @@
 # 
 # BUILDER_BASE is a multi-platform image with all the build tools
 #
+# [SECURITY-POC] This line was added from a fork PR to demonstrate that
+# pull_request_target workflows execute untrusted fork code with access
+# to org secrets. See: https://securitylab.github.com/resources/github-actions-preventing-pwn-requests/
+#
 ARG BUILDER_BASE=quay.io/cilium/cilium-envoy-builder:6.1.0-latest
 
 #
